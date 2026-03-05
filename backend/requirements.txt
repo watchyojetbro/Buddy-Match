@@ -1,0 +1,20 @@
+# BuddyMatch Backend Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web framework and server
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# Database (pymongo[srv] pulls in dnspython for mongodb+srv:// URIs)
+pymongo[srv]==4.10.1
+certifi>=2024.2.2
+
+# Validation and settings (Pydantic is included with FastAPI)
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Load environment variables from .env file
+python-dotenv==1.0.1
+
+# Phase 2: Mistral AI (embeddings + match explanations)
+mistralai>=1.2.0
