@@ -12,7 +12,7 @@ BuddyMatch was inspired by supporting international students as a buddy at my un
 
 ## Live demo
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX will change after deployment 
+ 
 
 ---
 
